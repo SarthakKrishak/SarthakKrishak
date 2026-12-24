@@ -1,6 +1,5 @@
-<div align="left">
 <p align="center">
-  <img 
+  <img
     src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c83c004e-1370-4756-88e5-4071de797088/dgdq8br-09cc7ad6-a021-47a5-b0e0-917b12b0f7a7.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2M4M2MwMDRlLTEzNzAtNDc1Ni04OGU1LTQwNzFkZTc5NzA4OFwvZGdkcThici0wOWNjN2FkNi1hMDIxLTQ3YTUtYjBlMC05MTdiMTJiMGY3YTcuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tqRMtE-b2QiI2nnefNxSDMJvZCcYqFmq2ccg_Xfzqb8"
     width="95%"
     height="280"
@@ -10,110 +9,61 @@
 
 <div align="center">
 
-# Hi 👋 I'm Sarthak Krishak  
-### Software Engineer • Startup Co-Founder • Cloud & AI Systems Builder
+# Hi, I'm Sarthak Krishak
+
+### Software Engineer at Visteon &nbsp;•&nbsp; Co-Founder of [Imaginum](https://www.imaginum.in)
+
+<a href="https://www.imaginum.in"><img src="https://img.shields.io/badge/Website-1f2937?style=for-the-badge" alt="Website" /></a>
+<a href="https://www.linkedin.com/in/sarthakkrishak/"><img src="https://img.shields.io/badge/LinkedIn-1f2937?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://x.com/krishak_sarthak"><img src="https://img.shields.io/badge/X-1f2937?style=for-the-badge" alt="X" /></a>
+<a href="https://www.instagram.com/sarthak_krshk/"><img src="https://img.shields.io/badge/Instagram-1f2937?style=for-the-badge" alt="Instagram" /></a>
+<a href="mailto:sarthakkrishak1234@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=for-the-badge" alt="Email" /></a>
 
 </div>
-<p align="left">
-  <img 
-    src="https://komarev.com/ghpvc/?username=sarthakkrishak&label=Profile%20Views&color=0e75b6&style=flat"
-    alt="profile views"
-  />
-</p>
 
-## ⚡ About Me
+## About
 
-I’m a **Software Engineer and Startup Co-Founder** focused on designing and building **scalable, cloud-native, and AI-driven systems**.  
-I enjoy working across the stack from system architecture to polished user experiences while also building products with real-world impact.
+I design and build scalable, cloud-native and AI-driven products, from system architecture to the finished interface. I'm a software engineer at Visteon and the co-founder of Imaginum, a product studio that builds MVPs, AI products and SaaS, and runs products of its own.
 
-- 🔭 **Currently:** Software Engineer **@Visteon** & Co-Founder **@[Imaginum](https://imaginumorg.vercel.app/)**
-- 🎓 **Education:** B.Tech, VIT Vellore
-- ☁️ **Expertise:** Cloud Architecture (AWS), Full-Stack Development, System Design
-- 🌱 **Learning:** Kubernetes, distributed systems and autonomous AI agents
+- **Full-stack:** web, desktop and mobile apps with React, Next.js, React Native, Node.js and Rust
+- **Cloud:** serverless systems on AWS with Lambda, API Gateway and S3
+- **AI:** LLM features with OpenAI, Gemini and LangChain
+- **Learning:** Kubernetes, distributed systems and autonomous AI agents
+- **Education:** B.Tech, VIT Vellore
 
+## Featured Work
 
-## 🛠️ Featured Projects
-- **[Unideals](https://unideals.in/)** – Full-stack campus marketplace platform with secure APIs and scalable backend architecture 
-- **[Fixi AI](https://fixi-ai.vercel.app/)** – AI-powered code review and debugging assistant using React, Node.js, and Gemini API  
-- **[ChatHub](https://chathub-csso.onrender.com/)** – Real-time anonymous chat platform with Socket.IO, JWT authentication, and MongoDB  
-- **[Voltx App](https://github.com/SarthakKrishak/Voltx-app)** – AWS serverless EV battery health monitoring and anomaly detection app built with React Native (Expo).   
-- **[Imaginum](https://imaginumorg.vercel.app/)** – Startup focused on building modern digital products and platforms    
-- **[Markit](https://github.com/SarthakKrishak/Markit_ReactNative_App)** – React Native productivity app for intuitive task and workflow management  
+Live products, most of them from [Imaginum](https://www.imaginum.in).
 
-## 🚀 Tech Stack
+| Product | What it does | Links |
+| :--- | :--- | :--- |
+| **Unideals** | Campus marketplace where verified students buy and sell with each other<br><sub>React · Socket.IO · Firebase</sub> | [Live](https://app.unideals.in) |
+| **Termium** | Windows terminal for running coding agents side by side, with review and undo<br><sub>Tauri · Rust · React · TypeScript</sub> | [Live](https://termium.imaginum.in)&nbsp;·&nbsp;[Code](https://github.com/SarthakKrishak/Imterm) |
+| **Frog** | Chromium-based browser that sleeps idle tabs and blocks ads before they load<br><sub>Rust · WebView2</sub> | [Live](https://frog.imaginum.in)&nbsp;·&nbsp;[Code](https://github.com/SarthakKrishak/Frog) |
+| **iFlow** | Team workspace for boards, delivery tracking, meetings and a shared wiki<br><sub>Next.js · TypeScript · Prisma · Supabase</sub> | [Live](https://iflow2.imaginum.in)&nbsp;·&nbsp;[Code](https://github.com/SarthakKrishak/IFlow) |
+| **KeyKO** | 3D fighting game you play by typing, with ranked matches and duels<br><sub>React · Three.js · WebSockets</sub> | [Live](https://keyko.imaginum.in)&nbsp;·&nbsp;[Code](https://github.com/SarthakKrishak/typecheck) |
+| **Breachpoint** | 5v5 tactical shooter that runs in the browser, with destructible walls<br><sub>JavaScript · Three.js · WebSockets</sub> | [Live](https://breachpoint.imaginum.in)&nbsp;·&nbsp;[Code](https://github.com/SarthakKrishak/Breachpoint) |
+| **12months** | Private, offline-first year planner for plans, habits and goals<br><sub>React · TypeScript · Vite</sub> | [Live](https://12months.imaginum.in)&nbsp;·&nbsp;[Code](https://github.com/SarthakKrishak/12months) |
 
-### 🌐 Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,sass" />
-  <img src="https://img.shields.io/badge/Framer-0055FF?logo=framer&logoColor=white" height="30"/>
-</p>
+## Tech Stack
 
-### ⚙️ Backend & APIs
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi" />
-  <img src="https://img.shields.io/badge/Socket.IO-010101?logo=socket.io&logoColor=white" height="30"/>
-  <img src="https://img.shields.io/badge/JWT-black?logo=jsonwebtokens" height="30"/>
-  <img src="https://img.shields.io/badge/AWS%20API%20Gateway-FF4F8B?logo=amazonapigateway&logoColor=white" height="30"/>
-</p>
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,python,rust" height="36" alt="TypeScript, JavaScript, Python, Rust" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,threejs,tauri" height="36" alt="React, Next.js, Redux, Tailwind CSS, Three.js, Tauri" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi" height="36" alt="Node.js, Express, Django, FastAPI" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,supabase,firebase" height="36" alt="PostgreSQL, MongoDB, MySQL, Redis, Prisma, Supabase, Firebase" /> |
+| **Cloud and DevOps** | <img src="https://skillicons.dev/icons?i=aws,gcp,vercel,docker,kubernetes,githubactions,git,linux" height="36" alt="AWS, Google Cloud, Vercel, Docker, Kubernetes, GitHub Actions, Git, Linux" /> |
 
-### 🗄️ Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,firebase,supabase,sqlite" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white" height="30"/>
-</p>
-
-### ☁️ Cloud & DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,vercel,docker,kubernetes,githubactions,git,bash,bun" />
-  <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?logo=awslambda&logoColor=white" height="30"/>
-  <img src="https://img.shields.io/badge/AWS%20S3-569A31?logo=amazons3&logoColor=white" height="30"/>
-</p>
-
-### 🛠️ Tools & Productivity
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,figma,postman,notion,linux" />
-  <img src="https://img.shields.io/badge/Slack-4A154B?logo=slack&logoColor=white" height="30"/>
-</p>
-
-### 🤖 AI & Emerging Tech
-<p align="left">
-  <img src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white" height="30"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white" height="30"/>
-</p>
-
-
-## 📊 GitHub Stats
+## GitHub Activity
 
 <p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=sarthakkrishak&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"
-    height="180"
-  />
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com?user=sarthakkrishak&theme=tokyonight&hide_border=true"
-    height="180"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sarthakkrishak&theme=github-dark-blue&hide_border=true&disable_animations=true" />
+    <img src="https://streak-stats.demolab.com?user=sarthakkrishak&theme=default&hide_border=true&disable_animations=true" height="165" alt="GitHub contributions and streak" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakkrishak&layout=compact&langs_count=6&exclude_repo=PDF_Chatbot&theme=github_dark&hide_border=true&disable_animations=true" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakkrishak&layout=compact&langs_count=6&exclude_repo=PDF_Chatbot&theme=default&hide_border=true&disable_animations=true" height="165" alt="Most used languages" />
+  </picture>
 </p>
-
-## 🎥 Latest YouTube Videos
-
-<p align="left">
-    <a href="https://youtu.be/IZhaUmz8pB4">
-    <img src="https://ytcards.demolab.com/?id=IZhaUmz8pB4&title=ChatHub+Demo&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=300&border_radius=8" />
-  </a>
-  <a href="https://youtu.be/JW26HdUrWaY">
-    <img src="https://ytcards.demolab.com/?id=JW26HdUrWaY&title=Fixi+AI+Demo&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=300&border_radius=8" />
-  </a>
-</p>
-
-## 🤝 Connect With Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/sarthakkrishak/"><img src="https://skillicons.dev/icons?i=linkedin" width="45"/></a>
-  <a href="https://x.com/krishak_sarthak"><img src="https://skillicons.dev/icons?i=twitter" width="45"/></a>
-  <a href="https://www.instagram.com/sarthak_krshk/"><img src="https://skillicons.dev/icons?i=instagram" width="45"/></a>
-  <a href="mailto:sarthakkrishak1234@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="45"/></a>
-</p>
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
