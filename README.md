@@ -8,9 +8,7 @@
 </p>
 
 <div id="toc" align="center">
-  <ul>
-    <summary><h1>Hi 👋 I'm Sarthak Krishak</h1></summary>
-  </ul>
+  <h1>Hi 👋 I'm Sarthak Krishak</h1>
   <h3>Software Engineer • Startup Co-Founder • Cloud & AI Systems Builder</h3>
 </div>
 
